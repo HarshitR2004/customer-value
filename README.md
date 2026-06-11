@@ -194,7 +194,7 @@ The SQL layer enabled structured, repeatable deep-dive analysis across five dime
 
 > **File:** [`dashboard/dashboard.pbix`](dashboard/dashboard.pbix)
 
-An interactive **Power BI dashboard** was built to visualize key metrics and enable self-service exploration by stakeholders. The dashboard surfaces segmentation distributions, geographic heatmaps, demographic breakdowns, and category performance — all driven by the feature-engineered dataset.
+An interactive **Power BI dashboard** was built to visualize key metrics and enable self-service exploration by stakeholders. The dashboard surfaces segmentation distributions, geographic heatmaps, demographic breakdowns, and category performance.
 
 ### Step 5 — Insight Synthesis & Deliverables
 
@@ -202,12 +202,12 @@ An interactive **Power BI dashboard** was built to visualize key metrics and ena
 
 The analytical findings were synthesized into four executive-ready deliverables:
 
-| Deliverable | Description |
-|---|---|
-| [`insights.md`](deliverables/insights.md) | Comprehensive written analysis covering segmentation, geography, demographics, categories, ICP, and strategic recommendations |
-| [`executive_summary.pdf`](deliverables/executive_summary.pdf) | High-level one-pager for leadership with key numbers and action items |
-| [`ideal_customer_profile.pdf`](deliverables/ideal_customer_profile.pdf) | Detailed profile of the Champion customer archetype |
-| [`promo_sunset_plan.pdf`](deliverables/promo_sunset_plan.pdf) | Strategic plan for gradually reducing promotional dependency among high-value segments |
+| Deliverable                                                             | Description                                                                                                                   |
+| -------------------------------------------------------------------------| -------------------------------------------------------------------------------------------------------------------------------|
+| [`insights.md`](deliverables/insights.md)                               | Comprehensive written analysis covering segmentation, geography, demographics, categories, ICP, and strategic recommendations |
+| [`executive_summary.pdf`](deliverables/executive_summary.pdf)           | High-level one-pager for leadership with key numbers and action items                                                         |
+| [`ideal_customer_profile.pdf`](deliverables/ideal_customer_profile.pdf) | Detailed profile of the Champion customer archetype                                                                           |
+| [`promo_sunset_plan.pdf`](deliverables/promo_sunset_plan.pdf)           | Strategic plan for gradually reducing promotional dependency among high-value segments                                        |
 
 ## 📌 Key Conclusions
 
